@@ -1,0 +1,21 @@
+name: action self-test
+
+# Runs this repository's GitHub Action from the checked-out code against a live site. Manual only.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Site to audit
+        default: https://ideatorlabs.github.io/
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          url: ${{ inputs.url }}
+          max-pages: "10"
+          fail-on: error
+          version: ${{ github.sha }}
