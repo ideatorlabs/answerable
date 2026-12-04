@@ -1,0 +1,53 @@
+name: Answerable audit
+description: Evidence-first SEO, AEO and GEO checks for a website (AI-crawler access, robots.txt, sitemap, llms.txt, schema, answer-first pages). Writes the report to the job summary.
+author: Ideator Labs
+branding:
+  icon: search
+  color: orange
+
+inputs:
+  url:
+    description: The site to audit, e.g. https://example.com
+    required: true
+  max-pages:
+    description: How many pages to check
+    default: "50"
+  fail-on:
+    description: Fail the job on findings at or above this level (error, warning, info, never)
+    default: error
+  version:
+    description: Git ref of Answerable to install (a tag such as v0.1.0, or main)
+    default: v0.1.0
+  python-version:
+    description: Python version to run with
+    default: "3.12"
+
+outputs:
+  report-json:
+    description: Path to the JSON report
+    value: ${{ steps.audit.outputs.report-json }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+    - name: Install Answerable
+      shell: bash
+      run: pip install "answerable @ git+https://github.com/ideatorlabs/answerable@${{ inputs.version }}"
+    - name: Audit
+      id: audit
+      shell: bash
+      env:
+        AUDIT_URL: ${{ inputs.url }}
+        MAX_PAGES: ${{ inputs.max-pages }}
+        FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        set +e
+        answerable audit "$AUDIT_URL" --max-pages "$MAX_PAGES" --format json --output answerable-report.json --fail-on never
+        answerable audit "$AUDIT_URL" --max-pages "$MAX_PAGES" --format markdown --output answerable-report.md --fail-on "$FAIL_ON"
+        status=$?
+        cat answerable-report.md >> "$GITHUB_STEP_SUMMARY"
+        echo "report-json=answerable-report.json" >> "$GITHUB_OUTPUT"
+        exit $status

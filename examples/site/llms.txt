@@ -1,0 +1,15 @@
+# Example Co
+
+> Example Co publishes short, sourced guides on robots.txt, llms.txt and structured data for small websites.
+
+Every guide is written in plain English, carries its publication date, and lists its sources with the date each one was checked.
+
+## Guides
+
+- [What is llms.txt?](https://www.example.com/guides/what-is-llms-txt.md): what the file is, where it goes and what it does not do
+- [How robots.txt groups work](https://www.example.com/guides/robots-txt-groups.html): how a crawler finds the rules that apply to it
+- [Glossary](https://www.example.com/glossary.html): terms used across the guides
+
+## Optional
+
+- [Old pricing page](https://www.example.com/old-page.html)

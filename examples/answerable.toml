@@ -1,0 +1,34 @@
+# Example Answerable settings for a fictional business, Example Co.
+# Run from this folder:  answerable lint drafts/*.md   |   answerable today   |   answerable matrix summary
+
+[site]
+url = "https://example.com/"
+name = "Example Co"
+aliases = ["ExampleCo", "Example Company"]
+competitors = ["Sample Store", "Demo Supplies"]
+domains = ["docs.example.com"]
+
+[content]
+answer_first_words = 60
+max_paragraph_sentences = 5
+stale_after_days = 30
+
+[matrix]
+questions = "questions.toml"
+engines = ["chatgpt", "perplexity", "gemini", "copilot"]
+log = "matrix.jsonl"
+
+[cadence]
+log = "DONE.md"
+max_age_days = 30
+
+[cadence.weekdays.sat]
+focus = "Linkable assets and open data"
+checks = [
+  "Update the public price-history dataset",
+  "Check every source on the dataset page carries a checked date",
+]
+
+[indexnow]
+# key = "0123456789abcdef0123456789abcdef"   # serve it at https://example.com/<key>.txt first
+endpoint = "https://api.indexnow.org/indexnow"

@@ -1,0 +1,25 @@
+# Copy to .github/workflows/answerable.yml in your site's repository.
+# Runs every Monday at 06:00 UTC, on demand, and after each push to main.
+name: Answerable audit
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ideatorlabs/answerable@v0.1.0
+        with:
+          url: https://example.com
+          max-pages: "100"
+          fail-on: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: answerable-report
+          path: answerable-report.*

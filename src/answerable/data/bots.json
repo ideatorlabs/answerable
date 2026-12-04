@@ -1,0 +1,44 @@
+{
+  "checked": "2026-12-04",
+  "note": "Every entry comes from the vendor's own page, read on the 'checked' date. 'robots' is what the vendor states: 'obeys' (says it honours robots.txt), 'may-ignore' (says rules may not apply, usually user-initiated fetches), 'control' (a robots.txt token that is not a crawler), or 'unstated' (the page gives an opt-out rule but does not say it always obeys). Re-check monthly: vendors add and rename bots.",
+  "bots": [
+    {"token": "GPTBot", "vendor": "OpenAI", "purpose": "training", "robots": "unstated", "engine": "ChatGPT", "ip_ranges": "https://openai.com/gptbot.json", "source": "https://developers.openai.com/api/docs/bots"},
+    {"token": "OAI-SearchBot", "vendor": "OpenAI", "purpose": "search", "robots": "unstated", "engine": "ChatGPT search", "ip_ranges": "https://openai.com/searchbot.json", "source": "https://developers.openai.com/api/docs/bots"},
+    {"token": "ChatGPT-User", "vendor": "OpenAI", "purpose": "user-fetch", "robots": "may-ignore", "engine": "ChatGPT", "ip_ranges": "https://openai.com/chatgpt-user.json", "source": "https://developers.openai.com/api/docs/bots"},
+    {"token": "OAI-AdsBot", "vendor": "OpenAI", "purpose": "ads", "robots": "unstated", "engine": "ChatGPT ads", "ip_ranges": "https://openai.com/adsbot.json", "source": "https://developers.openai.com/api/docs/bots"},
+
+    {"token": "ClaudeBot", "vendor": "Anthropic", "purpose": "training", "robots": "obeys", "engine": "Claude", "ip_ranges": "https://claude.com/crawling/bots.json", "source": "https://support.claude.com/en/articles/8896518"},
+    {"token": "Claude-SearchBot", "vendor": "Anthropic", "purpose": "search", "robots": "obeys", "engine": "Claude", "ip_ranges": "https://claude.com/crawling/bots.json", "source": "https://support.claude.com/en/articles/8896518"},
+    {"token": "Claude-User", "vendor": "Anthropic", "purpose": "user-fetch", "robots": "obeys", "engine": "Claude", "ip_ranges": "https://claude.com/crawling/bots.json", "source": "https://support.claude.com/en/articles/8896518"},
+
+    {"token": "PerplexityBot", "vendor": "Perplexity", "purpose": "search", "robots": "unstated", "engine": "Perplexity", "ip_ranges": "https://www.perplexity.ai/perplexitybot.json", "source": "https://docs.perplexity.ai/guides/bots"},
+    {"token": "Perplexity-User", "vendor": "Perplexity", "purpose": "user-fetch", "robots": "may-ignore", "engine": "Perplexity", "ip_ranges": "https://www.perplexity.ai/perplexity-user.json", "source": "https://docs.perplexity.ai/guides/bots"},
+
+    {"token": "Googlebot", "vendor": "Google", "purpose": "search", "robots": "obeys", "engine": "Google Search, AI Overviews, AI Mode", "ip_ranges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json", "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"},
+    {"token": "Google-Extended", "vendor": "Google", "purpose": "training", "robots": "control", "engine": "Gemini (training and grounding use)", "ip_ranges": null, "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"},
+    {"token": "Google-CloudVertexBot", "vendor": "Google", "purpose": "other", "robots": "obeys", "engine": "Vertex AI Agents (owner-requested crawls)", "ip_ranges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json", "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"},
+    {"token": "GoogleOther", "vendor": "Google", "purpose": "other", "robots": "obeys", "engine": "Google research and product teams", "ip_ranges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json", "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"},
+
+    {"token": "bingbot", "vendor": "Microsoft", "purpose": "search", "robots": "unstated", "engine": "Bing, Copilot", "ip_ranges": "https://www.bing.com/toolbox/bingbot.json", "source": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0", "unverified": "The vendor page did not render for automated reading on the checked date; token and IP list are from third-party registries. Re-check."},
+
+    {"token": "Applebot", "vendor": "Apple", "purpose": "search", "robots": "obeys", "engine": "Siri, Spotlight, Safari", "ip_ranges": "https://search.developer.apple.com/applebot.json", "source": "https://support.apple.com/en-us/119829"},
+    {"token": "Applebot-Extended", "vendor": "Apple", "purpose": "training", "robots": "control", "engine": "Apple foundation models", "ip_ranges": null, "source": "https://support.apple.com/en-us/119829"},
+
+    {"token": "meta-externalagent", "vendor": "Meta", "purpose": "training", "robots": "unstated", "engine": "Meta AI", "ip_ranges": null, "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"},
+    {"token": "meta-webindexer", "vendor": "Meta", "purpose": "search", "robots": "unstated", "engine": "Meta AI search", "ip_ranges": null, "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"},
+    {"token": "meta-externalfetcher", "vendor": "Meta", "purpose": "user-fetch", "robots": "may-ignore", "engine": "Meta AI", "ip_ranges": null, "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"},
+    {"token": "meta-externalads", "vendor": "Meta", "purpose": "ads", "robots": "unstated", "engine": "Meta ads", "ip_ranges": null, "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"},
+
+    {"token": "Amazonbot", "vendor": "Amazon", "purpose": "training", "robots": "obeys", "engine": "Amazon products, Alexa", "ip_ranges": null, "source": "https://developer.amazon.com/amazonbot"},
+    {"token": "Amzn-SearchBot", "vendor": "Amazon", "purpose": "search", "robots": "obeys", "engine": "Alexa search", "ip_ranges": null, "source": "https://developer.amazon.com/amazonbot"},
+    {"token": "Amzn-User", "vendor": "Amazon", "purpose": "user-fetch", "robots": "may-ignore", "engine": "Alexa", "ip_ranges": null, "source": "https://developer.amazon.com/amazonbot"},
+
+    {"token": "DuckAssistBot", "vendor": "DuckDuckGo", "purpose": "search", "robots": "unstated", "engine": "DuckDuckGo AI-assisted answers", "ip_ranges": "https://duckduckgo.com/duckassistbot.json", "source": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot"},
+
+    {"token": "MistralAI-User", "vendor": "Mistral AI", "purpose": "user-fetch", "robots": "unstated", "engine": "Mistral (Vibe)", "ip_ranges": "https://mistral.ai/mistralai-user-ips.json", "source": "https://docs.mistral.ai/robots"},
+    {"token": "MistralAI-Index", "vendor": "Mistral AI", "purpose": "search", "robots": "unstated", "engine": "Mistral (Vibe) search", "ip_ranges": "https://mistral.ai/mistralai-index-ips.json", "source": "https://docs.mistral.ai/robots"},
+    {"token": "MistralAI-Training", "vendor": "Mistral AI", "purpose": "training", "robots": "unstated", "engine": "Mistral models", "ip_ranges": null, "source": "https://docs.mistral.ai/robots"},
+
+    {"token": "CCBot", "vendor": "Common Crawl", "purpose": "training", "robots": "unstated", "engine": "Open dataset used by many model builders", "ip_ranges": "https://index.commoncrawl.org/ccbot.json", "source": "https://commoncrawl.org/ccbot"}
+  ]
+}

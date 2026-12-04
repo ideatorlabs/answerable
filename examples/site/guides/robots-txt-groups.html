@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>How robots.txt groups work | Example Co</title>
+  <meta name="description" content="How a crawler finds the robots.txt group that applies to it, and which rule wins when two rules match.">
+  <link rel="canonical" href="https://www.example.com/guides/robots-txt-groups.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How robots.txt groups work">
+  <meta property="og:image" content="https://www.example.com/images/robots-groups.png">
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How robots.txt groups work",
+      "datePublished": "2026-10-12",
+      "dateModified": "2026-11-20",
+      "author": {"@type": "Person", "name": "Ravi"},
+      "publisher": {"@type": "Organization", "name": "Example Co"},
+      "image": "https://www.example.com/images/robots-groups.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which group does a crawler follow?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The group that names its product token."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which rule wins when two rules match?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The longer rule; allow wins a tie."}
+        }
+      ]
+    }
+  ]
+  </script>
+</head>
+<body>
+  <nav><a href="/">Home</a> / <a href="/guides/what-is-llms-txt.html">Previous guide</a></nav>
+  <article>
+    <h1>How robots.txt groups work</h1>
+    <p>A robots.txt file is a list of groups. Each group starts with one or more user-agent lines and holds
+      the rules for those crawlers. A crawler follows the group that names it, or the group for every crawler
+      when none does.</p>
+    <p>Published <time datetime="2026-10-12">12 October 2026</time> by Ravi.</p>
+
+    <h2>Which group does a crawler follow?</h2>
+    <p>It follows every group whose user-agent line names its product token, compared without regard to
+      case, with all of their rules merged into one list. If no group names it, the crawler follows the group
+      for every crawler, written as a star. With neither, it may fetch everything.</p>
+
+    <h2>Which rule wins when two rules match?</h2>
+    <p>The longer rule wins; on a tie, allow wins.</p>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.rfc-editor.org/rfc/rfc9309.html">RFC 9309</a>, checked 2026-11-20</li>
+    </ul>
+  </article>
+</body>
+</html>

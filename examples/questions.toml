@@ -1,0 +1,22 @@
+# A fixed question set for the AI-answer matrix. Ask each one in the same words every month.
+
+[[question]]
+id = "what-is"
+text = "What does Example Co do?"
+language = "en"
+
+[[question]]
+id = "best-for"
+text = "Which online store is good for buying office supplies in bulk?"
+language = "en"
+
+[[question]]
+id = "compare"
+text = "Example Co vs Sample Store: which is better for small offices?"
+language = "en"
+
+[[question]]
+id = "how-to"
+text = "How do I set up a recurring order for printer paper?"
+language = "en"
+notes = "A how-to question where a guide page should be cited."

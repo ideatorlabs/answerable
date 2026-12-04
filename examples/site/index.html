@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example Co: guides to clear, findable websites</title>
+  <meta name="description" content="Short, sourced guides on robots.txt, llms.txt and structured data for small websites.">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta property="og:title" content="Example Co guides">
+  <meta property="og:image" content="https://www.example.com/images/cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.example.com/#org",
+        "name": "Example Co",
+        "url": "https://www.example.com/",
+        "logo": "https://www.example.com/images/logo.png",
+        "sameAs": ["https://social.example.org/example-co"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Example Co",
+        "url": "https://www.example.com/",
+        "publisher": {"@id": "https://www.example.com/#org"}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/guides/what-is-llms-txt.html">llms.txt</a>
+      <a href="/guides/robots-txt-groups.html">robots.txt groups</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Guides to clear, findable websites</h1>
+    <p>Example Co writes short guides for people who run small websites. Each guide answers one question in
+      its first paragraph, shows the date it was written, and lists the sources it relies on with the date
+      each source was last checked.</p>
+    <h2>Latest guides</h2>
+    <ul>
+      <li><a href="/guides/what-is-llms-txt.html">What is llms.txt?</a></li>
+      <li><a href="/guides/robots-txt-groups.html">How robots.txt groups work</a></li>
+      <li><a href="/old-page.html">Our old pricing page</a></li>
+    </ul>
+    <img src="/images/desk.png" alt="A notebook open on a desk next to a laptop">
+  </main>
+  <footer><p>Example Co, an example organisation used in documentation.</p></footer>
+</body>
+</html>

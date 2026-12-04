@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.example.com/guides/what-is-llms-txt.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://www.example.com/guides/robots-txt-groups.html</loc><lastmod>2099-01-01</lastmod></url>
+  <url><loc>https://www.example.com/old-page.html</loc><lastmod>2025-03-02</lastmod></url>
+  <url><loc>https://www.example.com/drafts/upcoming.html</loc></url>
+  <url><loc>https://www.example.com/missing.html</loc></url>
+  <url><loc>https://partner.example.net/joint-guide.html</loc></url>
+</urlset>
