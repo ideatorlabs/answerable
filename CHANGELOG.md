@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-07
+
+### Changed
+
+- New brand: a sticker logo (a magnifier with googly eyes), an animated README banner with an audit receipt and a
+  stamp, a receipt card showing what one finding looks like, and matching badges, social card and favicon.
+- The documentation site uses the same look (paper background, ink borders, hard shadows, pressable buttons), and
+  the README opens with a short summary.
+- The GitHub Action installs v0.1.1 by default.
+
+No changes to the checks, the CLI or the Python API.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
@@ -24,5 +36,6 @@ All notable changes to this project are documented here. The format follows
 - The Answerable Agent Skill (`skills/answerable/`) with the full method.
 - A GitHub Action for scheduled audits.
 
-[Unreleased]: https://github.com/ideatorlabs/answerable/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ideatorlabs/answerable/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/ideatorlabs/answerable/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/ideatorlabs/answerable/releases/tag/v0.1.0

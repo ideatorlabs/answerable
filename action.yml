@@ -16,8 +16,8 @@ inputs:
     description: Fail the job on findings at or above this level (error, warning, info, never)
     default: error
   version:
-    description: Git ref of Answerable to install (a tag such as v0.1.0, or main)
-    default: v0.1.0
+    description: Git ref of Answerable to install (a tag such as v0.1.1, or main)
+    default: v0.1.1
   python-version:
     description: Python version to run with
     default: "3.12"

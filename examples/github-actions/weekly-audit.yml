@@ -13,7 +13,7 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: ideatorlabs/answerable@v0.1.0
+      - uses: ideatorlabs/answerable@v0.1.1
         with:
           url: https://example.com
           max-pages: "100"

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "answerable"
-version = "0.1.0"
+version = "0.1.1"
 description = "An evidence-first framework for search and AI-answer visibility (SEO, AEO, GEO): site audits, AI-crawler access, llms.txt, schema and content checks, an AI-answer test log and a research cadence. CLI, Python library and Agent Skill."
 readme = "README.md"
 requires-python = ">=3.10"

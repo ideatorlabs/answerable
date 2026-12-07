@@ -4,7 +4,7 @@ description: Run evidence-first search and AI-answer visibility work (SEO, AEO, 
 license: Apache-2.0
 compatibility: Needs Python 3.10+ and the answerable CLI (pip install "answerable @ git+https://github.com/ideatorlabs/answerable"); live checks need network access.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   homepage: "https://ideatorlabs.github.io/answerable/"
 ---
 
