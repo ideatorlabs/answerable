@@ -1,15 +1,18 @@
-<p align="center"><a href="https://ideatorlabs.github.io/answerable/"><img src="https://raw.githubusercontent.com/ideatorlabs/answerable/main/docs/assets/brand/banner.png" alt="Answerable: Evidence-first SEO, AEO and GEO for any website. By Ideator Labs." width="100%"></a></p>
+<p align="center"><a href="https://ideatorlabs.github.io/answerable/"><img src="https://raw.githubusercontent.com/ideatorlabs/answerable/main/docs/assets/brand/banner.gif" alt="Answerable: SEO, AEO and GEO that brings receipts. No scores, just evidence. By Ideator Labs." width="100%"></a></p>
 <h1 align="center">Answerable</h1>
-<p align="center"><b>An evidence-first framework for search and AI-answer visibility (SEO, AEO, GEO): a CLI, a Python library and an Agent Skill.</b><br><sub>An open-source package by <a href="https://github.com/ideatorlabs">Ideator Labs</a></sub></p>
+<p align="center"><b>SEO, AEO + GEO that brings receipts.</b> Can ChatGPT, Claude, Perplexity and Google read your site, and will they quote it? Answerable checks, and shows its work.<br><sub>An open-source package by <a href="https://github.com/ideatorlabs">Ideator Labs</a> · CLI, Python library and Agent Skill</sub></p>
 <p align="center">
-  <a href="https://github.com/ideatorlabs/answerable/actions/workflows/ci.yml"><img src="https://github.com/ideatorlabs/answerable/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://ideatorlabs.github.io/answerable/"><img src="https://img.shields.io/badge/docs-ideatorlabs.github.io%2Fanswerable-F59E0B.svg" alt="Documentation"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
-  <img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+">
+  <a href="https://github.com/ideatorlabs/answerable/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ideatorlabs/answerable/ci.yml?branch=main&style=for-the-badge&label=tests&labelColor=16150F&color=C6F432" alt="Tests"></a>
+  <a href="https://ideatorlabs.github.io/answerable/"><img src="https://img.shields.io/badge/docs-read%20the%20receipts-C6F432?style=for-the-badge&labelColor=16150F" alt="Documentation"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-FF4D2E?style=for-the-badge&labelColor=16150F" alt="License: Apache-2.0"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-2D6BFF?style=for-the-badge&labelColor=16150F" alt="Python 3.10+">
 </p>
-<p align="center"><b><a href="https://ideatorlabs.github.io/answerable/">Documentation</a></b> · <a href="https://ideatorlabs.github.io/answerable/#60-second-quickstart">Quickstart</a> · <a href="https://ideatorlabs.github.io/answerable/method/">Method</a> · <a href="https://ideatorlabs.github.io/answerable/reference/">API reference</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b><a href="https://ideatorlabs.github.io/answerable/">Documentation</a></b> · <a href="https://ideatorlabs.github.io/answerable/#60-second-quickstart">Quickstart</a> · <a href="https://ideatorlabs.github.io/answerable/method/">Method</a> · <a href="https://ideatorlabs.github.io/answerable/ai-crawlers/">AI crawlers</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## Why it exists
+
+> **tl;dr** AI answer engines either cite your site or they don't. Answerable tells you why, with receipts: what it
+> saw, the rule's source, and the date that source was checked. No scores. No vibes. No cap.
 
 People now ask ChatGPT, Claude, Perplexity, Gemini and Google's AI answers as often as they search. Whether those
 engines can read your site, and whether they name and cite you, depends on details that change month to month:
@@ -84,6 +87,8 @@ for finding in lint_text(draft, name="pricing.md"):
 ```
 
 ## Concepts
+
+<p align="center"><img src="https://raw.githubusercontent.com/ideatorlabs/answerable/main/docs/assets/brand/receipt.png" alt="One finding printed as a receipt: rule robots.ai-search-blocked, severity warning, bot OAI-SearchBot, seen line 12 Disallow /, means not cited in answers, source vendor bot page, checked 2026-12-04." width="560"></p>
 
 ```
  answerable audit ──► robots.txt (RFC 9309) ──► AI-crawler matrix (vendor-sourced registry)

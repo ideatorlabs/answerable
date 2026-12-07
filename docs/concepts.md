@@ -1,5 +1,7 @@
 # Concepts
 
+<p align="center"><img src="https://raw.githubusercontent.com/ideatorlabs/answerable/main/docs/assets/brand/receipt.png" alt="One finding printed as a receipt: rule robots.ai-search-blocked, severity warning, bot OAI-SearchBot, seen line 12 Disallow /, means not cited in answers, source vendor bot page, checked 2026-12-04." width="560"></p>
+
 ```
  answerable audit ──► robots.txt (RFC 9309) ──► AI-crawler matrix (vendor-sourced registry)
                   ├─► sitemap.xml / index ──► pages ──► page facts ──► page + schema checks

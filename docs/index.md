@@ -3,18 +3,17 @@ hide:
   - navigation
 ---
 
-<div class="il-hero" markdown>
-<img src="assets/brand/icon-512.png" alt="" width="112" height="112">
-<div markdown>
-# Answerable
-<p class="il-tagline">Evidence-first SEO, AEO and GEO for any website</p>
-<p class="il-by">An open-source package by <a href="https://ideatorlabs.github.io/">Ideator Labs</a></p>
+<div class="pop-hero" markdown>
+<img src="assets/brand/banner.gif" alt="Answerable: SEO, AEO + GEO that brings receipts. By Ideator Labs." width="1280" height="420">
+<p class="pop-by">An open-source package by <a href="https://ideatorlabs.github.io/">Ideator Labs</a></p>
 [Get started](#install){ .md-button .md-button--primary }
 [GitHub](https://github.com/ideatorlabs/answerable){ .md-button }
 </div>
-</div>
 
 ## Why it exists
+
+> **tl;dr** AI answer engines either cite your site or they don't. Answerable tells you why, with receipts: what it
+> saw, the rule's source, and the date that source was checked. No scores. No vibes. No cap.
 
 People now ask ChatGPT, Claude, Perplexity, Gemini and Google's AI answers as often as they search. Whether those
 engines can read your site, and whether they name and cite you, depends on details that change month to month:
